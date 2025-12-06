@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bgGradR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#16213e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f3460;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="pinkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff004f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff6b6b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bgGradR)"/>
+  
+  <!-- Decorative dots -->
+  <g opacity="0.1">
+    <circle cx="30" cy="30" r="3" fill="#fff"/>
+    <circle cx="60" cy="30" r="3" fill="#fff"/>
+    <circle cx="90" cy="30" r="3" fill="#fff"/>
+    <circle cx="30" cy="60" r="3" fill="#fff"/>
+    <circle cx="370" cy="240" r="3" fill="#fff"/>
+    <circle cx="340" cy="240" r="3" fill="#fff"/>
+    <circle cx="370" cy="270" r="3" fill="#fff"/>
+  </g>
+  
+  <!-- Ice cream / order icon -->
+  <g transform="translate(200, 85)">
+    <circle cx="0" cy="0" r="45" fill="#ff004f" opacity="0.12"/>
+    <circle cx="0" cy="0" r="30" fill="#ff004f" opacity="0.2"/>
+    <!-- Shopping cart -->
+    <path d="M-18,5 L-14,-12 L18,-12 L14,8 L-10,8 Z" fill="none" stroke="#ff004f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-18,5 L-22,5" stroke="#ff004f" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="-7" cy="15" r="4" fill="#ff004f"/>
+    <circle cx="10" cy="15" r="4" fill="#ff004f"/>
+  </g>
+  
+  <!-- Form elements -->
+  <g transform="translate(80, 170)">
+    <rect x="0" y="0" width="70" height="10" rx="3" fill="#fff" opacity="0.15"/>
+    <rect x="0" y="18" width="70" height="10" rx="3" fill="#fff" opacity="0.15"/>
+    <rect x="0" y="36" width="45" height="12" rx="4" fill="url(#pinkGrad)" opacity="0.7"/>
+  </g>
+  
+  <g transform="translate(250, 170)">
+    <rect x="0" y="0" width="70" height="10" rx="3" fill="#fff" opacity="0.15"/>
+    <rect x="0" y="18" width="70" height="10" rx="3" fill="#fff" opacity="0.15"/>
+    <rect x="20" y="36" width="50" height="12" rx="4" fill="url(#pinkGrad)" opacity="0.7"/>
+  </g>
+  
+  <!-- Centered Text -->
+  <text x="200" y="140" text-anchor="middle" dominant-baseline="middle" fill="#fff" font-family="Outfit, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="1">REPINTS</text>
+  <text x="200" y="165" text-anchor="middle" dominant-baseline="middle" fill="#fff" font-family="Outfit, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="1">ORDER FORM</text>
+</svg>

@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Avanthi's Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="shortcut icon" href="/images/logo.png" />
+  </head>
+  <body>
+    <div id="header">
+      <div class="container">
+        <nav>
+          <img src="images/logo.png" class="logo" alt="Logo" />
+          <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Projects</a></li>
+            <li><a href="#services">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <i class="fas fa-times" onclick="closemenu()"></i>
+          </ul>
+          <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+          <p class="tagline">NTU REP Scholar</p>
+          <p class="tagline">Year 2 Computer Science Student</p>
+          <h1>Hi, I'm <span>Avanthi</span>.</h1>
+        </div>
+      </div>
+    </div>
+
+    <!--About-->
+    <div id="about">
+      <div class="container">
+        <h1 class="subtitle">About Me</h1>
+        <p class="about-intro">
+          I'm a motivated <strong>second-year REP student</strong> at
+          <strong>Nanyang Technological University</strong>, specialising in
+          <strong>Computer Science</strong>. I've built a solid foundation in
+          <strong>Python</strong> and <strong>data structures</strong>, and am
+          currently sharpening my <strong>full-stack web development</strong>
+          abilities through personal projects and hackathons.
+        </p>
+
+        <div class="tab-titles">
+          <p class="tab-links active-link" onclick="opentab('skills')">
+            Skills
+          </p>
+          <p class="tab-links" onclick="opentab('experience')">Experience</p>
+          <p class="tab-links" onclick="opentab('education')">Education</p>
+          <p class="tab-links" onclick="opentab('interests')">Interests</p>
+        </div>
+
+        <div class="tab-contents active-tab" id="skills">
+          <ul>
+            <li>
+              <span>Programming Languages</span><br />
+              Python, JavaScript, Java, R, SQL, HTML/CSS
+            </li>
+            <li>
+              <span>Frameworks & Tools</span><br />
+              React, Node.js, FastAPI, Next.js, Express, PostgreSQL, Firebase,
+              AWS, Vercel, Docker, Git/GitHub, REST APIs, Shiny
+            </li>
+            <li>
+              <span>Core Competencies</span><br />
+              Full-stack Development, Cloud Deployment, System Design, Data
+              Modelling, ML Integration, Quantitative Reasoning
+            </li>
+            <li>
+              <span>Languages</span><br />
+              English (Fluent), Tamil (Fluent), Mandarin (Conversational),
+              Telugu (Conversational)
+            </li>
+          </ul>
+        </div>
+
+        <div class="tab-contents" id="experience">
+          <ul>
+            <li>
+              <span>Consulting Intern — One Zeus Solutions Pte Ltd</span>
+              <em>Dec 2024 – Jan 2025</em><br />
+              Performed market research and data analysis to support strategic
+              decision-making. Identified emerging trends and competitive risks,
+              contributing to client recommendation reports. Built financial
+              benchmarking models using industry data.
+            </li>
+            <li>
+              <span>WiSE Intern — Jane Street (Hong Kong)</span>
+              <em>Jul 2024</em><br />
+              Participated in workshops on quantitative trading, probability,
+              and algorithmic thinking. Solved trading-related problem sets to
+              understand market behavior and microstructure.
+            </li>
+            <li>
+              <span
+                >Biostatistics & Data Science Intern — Boehringer-Ingelheim
+                (Germany)</span
+              >
+              <em>Jan 2024 – Feb 2024</em><br />
+              Built R/Shiny tools to process experimental data. Created
+              interactive dashboards for data visualization and supported
+              statistical analysis for pharmaceutical research.
+            </li>
+            <li>
+              <span>Data Analytics Intern — Science Centre Singapore</span>
+              <em>Nov 2021 – Dec 2021</em><br />
+              Studied Qlik Sense workflows for data reporting and exhibit
+              analytics. Created user guides documenting formulas and dashboard
+              logic.
+            </li>
+            <li>
+              <span>Software Development Intern — AI Digitalworld</span>
+              <em>Aug 2021 – Jul 2022</em><br />
+              Spearheaded development of <em>Equalify</em>, an AWS-based
+              application promoting social accessibility. Contributed to feature
+              discussions, testing and implementation cycles.
+            </li>
+          </ul>
+        </div>
+
+        <div class="tab-contents" id="education">
+          <ul>
+            <li>
+              <span>NTU Renaissance Engineering Programme</span>
+              <em>Aug 2024 – Nov 2028</em><br />
+              BSc in Computer Science | MSc in Technology Management<br />
+              Minor in Mathematics | NTU REP Scholar<br />
+              <strong>GPA: 4.62/5.0</strong>
+            </li>
+            <li>
+              <span>Raffles Institution</span>
+              <em>Jan 2022 – Dec 2023</em><br />
+              A-Level Results: <strong>90RP</strong><br />
+              Raffles Academy (Mathematics & Physics)<br />
+              MOE Pre-U Scholar
+            </li>
+            <li>
+              <span>Raffles Girls' School (Secondary)</span>
+              <em>2018 – 2021</em><br />
+              Year 4 GPA: 3.93/4.0
+            </li>
+          </ul>
+        </div>
+
+        <div class="tab-contents" id="interests">
+          <div class="interests-grid">
+            <div class="interest-item">
+              <i class="fas fa-basketball"></i>
+              <span>Basketball</span>
+            </div>
+            <div class="interest-item">
+              <i class="fas fa-puzzle-piece"></i>
+              <span>Puzzles</span>
+            </div>
+            <div class="interest-item">
+              <i class="fas fa-code"></i>
+              <span>Hackathons</span>
+            </div>
+            <div class="interest-item">
+              <i class="fas fa-plane"></i>
+              <span>Travelling</span>
+            </div>
+            <div class="interest-item">
+              <i class="fas fa-music"></i>
+              <span>Dance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--Portfolio / Projects-->
+    <div id="portfolio">
+      <div class="container">
+        <h1 class="subtitle">Projects</h1>
+        <p class="section-desc">
+          Full-stack development, ML integration, and real-world applications.
+        </p>
+        <div class="work-list">
+          <!-- Basket Trading Optimizer - Nov 2025 -->
+          <div class="work">
+            <img src="images/work-4.svg" alt="Basket Trading Optimizer" />
+            <div class="layer">
+              <h3>Basket Trading Optimizer</h3>
+              <p class="project-date">Nov 2025</p>
+              <p>
+                ML app optimizing basket-trading strategies using mean-variance,
+                risk parity, and momentum weighting. Bayesian Optimization for
+                parameter tuning with FastAPI + React dashboard.
+              </p>
+              <a
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://github.com/avan365/BasketTrading.git"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+            </div>
+          </div>
+          <!-- DonateSG - Sep 2025 -->
+          <div class="work">
+            <img src="images/work-donate.svg" alt="DonateSG" />
+            <div class="layer">
+              <h3>DonateSG</h3>
+              <p class="project-date">Sep 2025</p>
+              <p>
+                Full-stack donation platform built with Next.js/React and
+                PostgreSQL. Item request workflows, real-time status updates,
+                and user management. Deployed on Vercel.
+              </p>
+              <a
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://donatesg.vercel.app/"
+                ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+          <!-- REPints Order Form - May 2025 -->
+          <div class="work">
+            <img src="images/work-repints.svg" alt="REPints Order Form" />
+            <div class="layer">
+              <h3>REPints Order Form</h3>
+              <p class="project-date">May 2025</p>
+              <p>
+                Web app for F&B business with real-time pricing, flavor
+                selectors, and payment screenshot upload. Staff dashboard
+                reduced manual consolidation by 70%.
+              </p>
+              <a
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://re-pints.w3spaces.com/"
+                ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+          <!-- BPH Decision Aid - May 2025 -->
+          <div class="work">
+            <img src="images/work-bph.svg" alt="BPH Decision Aid" />
+            <div class="layer">
+              <h3>BPH Decision Aid</h3>
+              <p class="project-date">May 2025</p>
+              <p>
+                Healthcare decision-support app for BPH patients with NUH
+                clinician feedback. Interactive treatment pathways and
+                responsive UI.
+              </p>
+              <a
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://bph-decisionaid.w3spaces.com/"
+                ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--Achievements-->
+    <div id="services">
+      <div class="container">
+        <h1 class="subtitle">Achievements</h1>
+        <p class="section-desc">
+          Hackathons, competitions, and academic recognition.
+        </p>
+
+        <!-- All achievement cards in one grid for proper responsive flow -->
+        <div class="services-list">
+          <div class="card" onclick="toggleBox(this)">
+            <i class="fas fa-dollar-sign"></i>
+            <h2>NTU FinForge 2025</h2>
+            <p class="achievement-tag">Finalist</p>
+            <p>
+              Investment-recommendation web app with zero-shot classification
+              and sentiment analysis. React dashboard with real-time insights.
+              Top 5 of 30+ teams.
+            </p>
+          </div>
+          <div class="card" onclick="toggleBox(this)">
+            <i class="fas fa-chart-line"></i>
+            <h2>Optiver Volatility Workshop</h2>
+            <p class="achievement-tag">Top Scorer</p>
+            <p>
+              Volatility-based trading strategy using time-series analysis.
+              Optimized entry/exit signals with lowest model error metrics.
+            </p>
+          </div>
+          <div class="card" onclick="toggleBox(this)">
+            <i class="fas fa-lightbulb"></i>
+            <h2>iNTUition v11.0 2025</h2>
+            <p class="achievement-tag">Top 10</p>
+            <p>
+              AI-driven change-management platform with adoption-analytics
+              dashboard. Sentiment capture and tool-recommendation logic.
+            </p>
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://drive.google.com/file/d/1t4JAgaooxq373OAXbErhDOixDNZwvn5F/view?usp=drive_link"
+            >
+              Learn More
+            </a>
+          </div>
+          <div class="card" onclick="toggleBox(this)">
+            <i class="fas fa-leaf"></i>
+            <h2>BOS x NTU Earthlink</h2>
+            <p class="achievement-tag">Mar 2025</p>
+            <p>
+              Strategic case proposal for sustainable AI deployment in finance.
+              Methods to reduce model training emissions while maintaining
+              performance.
+            </p>
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://drive.google.com/file/d/1Q2BdFRcgt-HcLGR_L5w-5WLJhxfYasFv/view?usp=sharing"
+            >
+              Learn More
+            </a>
+          </div>
+          <div class="card" onclick="toggleBox(this)">
+            <i class="fas fa-heartbeat"></i>
+            <h2>Global Health IGC 2024</h2>
+            <p class="achievement-tag">Nov 2024</p>
+            <p>
+              AI-enhanced knee brace concept for osteoarthritis rehabilitation
+              with motion tracking for personalized support.
+            </p>
+          </div>
+          <div class="card" onclick="toggleBox(this)">
+            <i class="fas fa-robot"></i>
+            <h2>Pentahack (AISingapore & Google)</h2>
+            <p class="achievement-tag">Top 5 Finalist</p>
+            <p>
+              AI solution for social and sustainability challenges. Scalable
+              architecture with cloud-integrated inference (GCP/AWS).
+            </p>
+          </div>
+        </div>
+
+        <!-- Row 3: Math Competitions (Combined) -->
+        <div class="services-list single-card">
+          <div class="card math-card" onclick="toggleBox(this)">
+            <i class="fas fa-calculator"></i>
+            <h2>Mathematics Competitions</h2>
+            <p class="achievement-tag">2018 – 2023</p>
+            <p>
+              <strong>Singapore Mathematical Olympiad</strong><br />
+              Open: Silver (2023), Bronze (2022 & 2021)<br />
+              Senior: <span class="gold">Gold (2021)</span>, Silver (2020)<br />
+              Junior: <span class="gold">Gold (2019)</span>, Silver (2018)<br /><br />
+              <strong>Australian Mathematics Competition</strong><br />
+              Distinction (2018 & 2019)
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--Contact-->
+    <div id="contact">
+      <div class="container">
+        <div class="contact">
+          <h1 class="subtitle">Get In Touch</h1>
+          <p class="contact-intro">
+            Always open to new opportunities, collaborations, or just chatting
+            about tech!
+          </p>
+          <div class="contact-info">
+            <p><i class="fas fa-paper-plane"></i>avanthi365@gmail.com</p>
+            <p><i class="fas fa-phone"></i>+65 89319307</p>
+          </div>
+          <div class="social-icons">
+            <a
+              href="https://www.linkedin.com/in/avanthi-vasudevan/"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="LinkedIn"
+              ><i class="fa-brands fa-linkedin"></i
+            ></a>
+            <a
+              href="https://github.com/avan365"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="GitHub"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+          </div>
+          <a href="images/AvanthiVasudevan_CV.pdf" download class="btn btn-2">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>Built with love (and some coffee)</p>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" onclick="scrollToTop()">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+      // Tab functionality
+      var tablinks = document.getElementsByClassName("tab-links");
+      var tabcontents = document.getElementsByClassName("tab-contents");
+      function opentab(tabname) {
+        for (tablink of tablinks) {
+          tablink.classList.remove("active-link");
+        }
+        for (tabcontent of tabcontents) {
+          tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+      }
+
+      // Mobile menu
+      var sidemenu = document.getElementById("sidemenu");
+      function openmenu() {
+        sidemenu.style.right = "0";
+      }
+      function closemenu() {
+        sidemenu.style.right = "-300px";
+      }
+
+      // Achievement card toggle
+      function toggleBox(el) {
+        el.classList.toggle("active");
+      }
+
+      // Scroll to top button
+      var scrollBtn = document.getElementById("scrollTop");
+      window.onscroll = function () {
+        if (
+          document.body.scrollTop > 300 ||
+          document.documentElement.scrollTop > 300
+        ) {
+          scrollBtn.classList.add("visible");
+        } else {
+          scrollBtn.classList.remove("visible");
+        }
+      };
+      function scrollToTop() {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    </script>
+  </body>
+</html>
