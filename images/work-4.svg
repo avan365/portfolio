@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#16213e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f3460;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff004f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff6b6b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bgGrad)"/>
+  
+  <!-- Grid pattern -->
+  <g opacity="0.08">
+    <line x1="0" y1="50" x2="400" y2="50" stroke="#fff" stroke-width="0.5"/>
+    <line x1="0" y1="100" x2="400" y2="100" stroke="#fff" stroke-width="0.5"/>
+    <line x1="0" y1="150" x2="400" y2="150" stroke="#fff" stroke-width="0.5"/>
+    <line x1="0" y1="200" x2="400" y2="200" stroke="#fff" stroke-width="0.5"/>
+    <line x1="0" y1="250" x2="400" y2="250" stroke="#fff" stroke-width="0.5"/>
+    <line x1="80" y1="0" x2="80" y2="300" stroke="#fff" stroke-width="0.5"/>
+    <line x1="160" y1="0" x2="160" y2="300" stroke="#fff" stroke-width="0.5"/>
+    <line x1="240" y1="0" x2="240" y2="300" stroke="#fff" stroke-width="0.5"/>
+    <line x1="320" y1="0" x2="320" y2="300" stroke="#fff" stroke-width="0.5"/>
+  </g>
+  
+  <!-- Stock chart line -->
+  <polyline 
+    points="30,200 70,170 110,185 150,130 190,150 230,95 270,110 310,75 350,85 380,55" 
+    fill="none" 
+    stroke="url(#accentGrad)" 
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  
+  <!-- Data points -->
+  <circle cx="150" cy="130" r="5" fill="#ff004f"/>
+  <circle cx="230" cy="95" r="5" fill="#ff004f"/>
+  <circle cx="310" cy="75" r="5" fill="#ff004f"/>
+  
+  <!-- Bar chart elements -->
+  <rect x="50" y="215" width="22" height="35" fill="#ff004f" opacity="0.5" rx="2"/>
+  <rect x="85" y="195" width="22" height="55" fill="#ff004f" opacity="0.6" rx="2"/>
+  <rect x="120" y="175" width="22" height="75" fill="#ff004f" opacity="0.7" rx="2"/>
+  <rect x="155" y="160" width="22" height="90" fill="#ff004f" opacity="0.8" rx="2"/>
+  
+  <!-- Centered Text -->
+  <text x="200" y="140" text-anchor="middle" dominant-baseline="middle" fill="#fff" font-family="Outfit, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="1">BASKET TRADING</text>
+  <text x="200" y="165" text-anchor="middle" dominant-baseline="middle" fill="#fff" font-family="Outfit, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="1">OPTIMIZER</text>
+</svg>

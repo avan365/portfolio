@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#16213e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f3460;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff004f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff6b6b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bgGrad2)"/>
+  
+  <!-- Decorative circles -->
+  <circle cx="50" cy="50" r="80" fill="#ff004f" opacity="0.05"/>
+  <circle cx="350" cy="250" r="100" fill="#ff004f" opacity="0.05"/>
+  <circle cx="300" cy="80" r="60" fill="#ff004f" opacity="0.03"/>
+  
+  <!-- Connection lines -->
+  <g opacity="0.15">
+    <line x1="100" y1="80" x2="200" y2="120" stroke="#ff004f" stroke-width="1" stroke-dasharray="5,5"/>
+    <line x1="200" y1="120" x2="300" y2="80" stroke="#ff004f" stroke-width="1" stroke-dasharray="5,5"/>
+    <line x1="200" y1="120" x2="150" y2="200" stroke="#ff004f" stroke-width="1" stroke-dasharray="5,5"/>
+    <line x1="200" y1="120" x2="250" y2="200" stroke="#ff004f" stroke-width="1" stroke-dasharray="5,5"/>
+  </g>
+  
+  <!-- Heart icon (top) -->
+  <g transform="translate(200, 90)">
+    <path d="M0,-12 C-12,-24 -32,-12 -32,4 C-32,24 0,40 0,40 C0,40 32,24 32,4 C32,-12 12,-24 0,-12" 
+          fill="url(#heartGrad)" 
+          transform="scale(0.6)"
+          opacity="0.8"/>
+  </g>
+  
+  <!-- Person icons -->
+  <g transform="translate(100, 65)">
+    <circle cx="0" cy="0" r="12" fill="#fff" opacity="0.6"/>
+    <circle cx="0" cy="-4" r="5" fill="#1a1a2e"/>
+    <ellipse cx="0" cy="6" rx="6" ry="4" fill="#1a1a2e"/>
+  </g>
+  
+  <g transform="translate(300, 65)">
+    <circle cx="0" cy="0" r="12" fill="#fff" opacity="0.6"/>
+    <circle cx="0" cy="-4" r="5" fill="#1a1a2e"/>
+    <ellipse cx="0" cy="6" rx="6" ry="4" fill="#1a1a2e"/>
+  </g>
+  
+  <g transform="translate(150, 190)">
+    <circle cx="0" cy="0" r="12" fill="#ff004f" opacity="0.5"/>
+    <circle cx="0" cy="-4" r="5" fill="#fff"/>
+    <ellipse cx="0" cy="6" rx="6" ry="4" fill="#fff"/>
+  </g>
+  
+  <g transform="translate(250, 190)">
+    <circle cx="0" cy="0" r="12" fill="#ff004f" opacity="0.5"/>
+    <circle cx="0" cy="-4" r="5" fill="#fff"/>
+    <ellipse cx="0" cy="6" rx="6" ry="4" fill="#fff"/>
+  </g>
+  
+  <!-- Centered Text -->
+  <text x="200" y="150" text-anchor="middle" dominant-baseline="middle" fill="#fff" font-family="Outfit, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="2">DONATESG</text>
+</svg>
